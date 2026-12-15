@@ -1,0 +1,11 @@
+﻿mediapipe
+opencv-python
+numpy
+streamlit
+streamlit-webrtc
+gTTS
+pandas
+python-dotenv
+fastapi
+uvicorn[standard]
+python-multipart

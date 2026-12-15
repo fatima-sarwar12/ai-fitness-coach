@@ -1,0 +1,28 @@
+{
+  "classes": [
+    "squat",
+    "push_up",
+    "biceps_curl",
+    "other"
+  ],
+  "parameters": 59556,
+  "seq_len": 30,
+  "seq_fps": 15,
+  "test_window_acc": 0.8333333333333334,
+  "test_video_acc_4class": 0.9375,
+  "test_video_acc_3_exercises": 0.9545454545454546,
+  "best_val_video_acc": 0.9666666666666667,
+  "epochs_run": 32,
+  "videos": {
+    "train": 139,
+    "val": 30,
+    "test": 32
+  },
+  "robustness": {
+    "original": 0.9375,
+    "mirrored (left-right)": 0.9375,
+    "camera turned +30\u00b0": 0.96875,
+    "camera turned -30\u00b0": 0.9375,
+    "camera turned +60\u00b0": 0.84375
+  }
+}
