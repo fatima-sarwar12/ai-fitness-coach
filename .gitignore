@@ -1,0 +1,22 @@
+# secrets - never commit
+.env
+
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+
+# local data and big files
+data/*.db
+data/videos/
+*.pt
+*.mp4
+*.mov
+
+# the pose model is downloaded (see README); the small BiLSTM weights are kept
+ai/models/*.task
+
+# React build and packages
+frontend/node_modules/
+frontend/dist/
