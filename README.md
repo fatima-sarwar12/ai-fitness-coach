@@ -1,8 +1,7 @@
 # AI Fitness Coach
 
-BSCS 5F, Artificial Intelligence, The University of Lahore (instructor: Mam Saba Ramzan)
-
-Group: Fatima Sarwar 70173356, Alishba Amjad 70175452, Tuba Sajid 70175356, Ramla Qasim 70175483
+BSCS 5F, Artificial Intelligence, The University of Lahore
+Group: Fatima Sarwar, Alishba Amjad , Tuba Sajid , Ramla Qasim 
 
 The app watches a workout (uploaded video or live webcam), finds the exercise, counts the reps, checks the
 form and coaches the user. Exercises: squat, push-up, biceps curl.
