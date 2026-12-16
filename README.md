@@ -1,7 +1,6 @@
 # AI Fitness Coach
 
-BSCS 5F, Artificial Intelligence, The University of Lahore
-Group: Fatima Sarwar, Alishba Amjad , Tuba Sajid , Ramla Qasim 
+Artificial Intelligence, The University of Lahore 
 
 The app watches a workout (uploaded video or live webcam), finds the exercise, counts the reps, checks the
 form and coaches the user. Exercises: squat, push-up, biceps curl.
